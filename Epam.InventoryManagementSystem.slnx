@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Epam.InventoryManagementSystem/Epam.InventoryManagementSystem.csproj" />
+  <Project Path="Inventory.Application/Inventory.Application.csproj" />
+  <Project Path="Inventory.ConsoleUI/Inventory.ConsoleUI.csproj" />
+  <Project Path="Inventory.Contracts/Inventory.Contracts.csproj" />
+  <Project Path="Inventory.Domain/Inventory.Domain.csproj" />
+</Solution>
